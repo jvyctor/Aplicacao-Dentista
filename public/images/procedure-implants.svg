@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="implanteBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e3f2fd;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#bbdefb;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="300" fill="url(#implanteBg)"/>
+  
+  <!-- Implant Icon -->
+  <!-- Tooth structure -->
+  <g transform="translate(150, 80)">
+    <!-- Crown -->
+    <path d="M -15 0 L -15 30 Q 0 45, 15 30 L 15 0 Q 0 -10, -15 0" fill="#f5deb3" stroke="#d4a574" stroke-width="2"/>
+    <!-- Root -->
+    <rect x="-8" y="30" width="16" height="40" fill="#c0a080" stroke="#8b7355" stroke-width="1.5"/>
+    <!-- Implant screw -->
+    <rect x="-3" y="70" width="6" height="20" fill="#c0c0c0" stroke="#808080" stroke-width="1"/>
+    <line x1="-3" y1="74" x2="3" y2="74" stroke="#808080" stroke-width="0.5"/>
+    <line x1="-3" y1="78" x2="3" y2="78" stroke="#808080" stroke-width="0.5"/>
+    <line x1="-3" y1="82" x2="3" y2="82" stroke="#808080" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Checkmark -->
+  <circle cx="320" cy="80" r="35" fill="#4caf50"/>
+  <path d="M 300 80 L 315 95 L 340 65" stroke="white" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Text -->
+  <text x="200" y="210" font-size="24" font-weight="bold" text-anchor="middle" fill="#1976d2">Implantes</text>
+  <text x="200" y="240" font-size="14" text-anchor="middle" fill="#666">Segurança e Durabilidade</text>
+  
+  <!-- Icons for features -->
+  <circle cx="80" cy="250" r="20" fill="#0097a7"/>
+  <path d="M 70 250 L 80 260 L 95 245" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="130" y="260" font-size="12" fill="#666">Tecnologia Premium</text>
+  
+  <circle cx="240" cy="250" r="20" fill="#0097a7"/>
+  <path d="M 230 250 L 240 260 L 255 245" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="280" y="260" font-size="12" fill="#666">Resultado Natural</text>
+</svg>

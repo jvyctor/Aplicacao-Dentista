@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="clearBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f3e5f5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e1bee7;stop-opacity:1" />
+    </linearGradient>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#9c27b0" />
+    </marker>
+  </defs>
+  
+  <rect width="400" height="300" fill="url(#clearBg)"/>
+  
+  <!-- Whitening/Teeth Icon -->
+  <g transform="translate(120, 60)">
+    <!-- Tooth before -->
+    <rect x="0" y="0" width="30" height="50" fill="#e8d4b0" stroke="#999" stroke-width="2" rx="3"/>
+    <!-- Arrow -->
+    <path d="M 45 20 L 65 20" stroke="#9c27b0" stroke-width="3" fill="none" stroke-linecap="round" marker-end="url(#arrowhead)"/>
+    <!-- Tooth after -->
+    <rect x="70" y="0" width="30" height="50" fill="white" stroke="#e0e0e0" stroke-width="2" rx="3"/>
+    <!-- Shine -->
+    <ellipse cx="82" cy="15" rx="4" ry="8" fill="#ffffff" opacity="0.6"/>
+  </g>
+  
+  <!-- Laser beam -->
+  <line x1="150" y1="130" x2="150" y2="170" stroke="#ffc107" stroke-width="3" opacity="0.7"/>
+  <circle cx="150" cy="125" r="8" fill="#ffc107"/>
+  
+  <!-- Stars for brightness -->
+  <circle cx="100" cy="140" r="6" fill="#ffc107"/>
+  <path d="M 100 135 L 100 145 M 95 140 L 105 140" stroke="#ffc107" stroke-width="1"/>
+  <circle cx="200" cy="145" r="5" fill="#ffc107"/>
+  <path d="M 200 141 L 200 149 M 196 145 L 204 145" stroke="#ffc107" stroke-width="0.8"/>
+  
+  <!-- Text -->
+  <text x="200" y="220" font-size="24" font-weight="bold" text-anchor="middle" fill="#9c27b0">Clareamento</text>
+  <text x="200" y="250" font-size="14" text-anchor="middle" fill="#666">Dentes Mais Brancos e Brilhantes</text>
+  
+  <!-- Features -->
+  <circle cx="80" cy="270" r="18" fill="#9c27b0"/>
+  <text x="80" y="278" font-size="20" text-anchor="middle" fill="white">⚡</text>
+  <text x="130" y="280" font-size="12" fill="#666">Rápido e Seguro</text>
+  
+  <circle cx="240" cy="270" r="18" fill="#9c27b0"/>
+  <text x="240" y="278" font-size="20" text-anchor="middle" fill="white">✓</text>
+  <text x="290" y="280" font-size="12" fill="#666">Resultados Imediatos</text>
+</svg>

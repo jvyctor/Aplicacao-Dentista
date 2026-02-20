@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700">
+  <defs>
+    <linearGradient id="skinGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f4a460;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4824d;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0f8ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0f4ff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="coatGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8f4ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d0e8ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="700" fill="url(#bgGradient)"/>
+  
+  <!-- Dentist (Top) -->
+  <!-- Coat -->
+  <ellipse cx="200" cy="280" rx="80" ry="100" fill="url(#coatGradient)" stroke="#b0d0ff" stroke-width="2"/>
+  
+  <!-- Dentist Head -->
+  <circle cx="200" cy="150" r="70" fill="url(#skinGradient)"/>
+  
+  <!-- Hair -->
+  <path d="M 130 150 Q 130 80, 200 70 Q 270 80, 270 150" fill="#3d2817"/>
+  
+  <!-- Eyes (Dentist) -->
+  <circle cx="175" cy="125" r="8" fill="white"/>
+  <circle cx="175" cy="126" r="5" fill="#4a90e2"/>
+  <circle cx="176" cy="124" r="2" fill="black"/>
+  
+  <circle cx="225" cy="125" r="8" fill="white"/>
+  <circle cx="225" cy="126" r="5" fill="#4a90e2"/>
+  <circle cx="226" cy="124" r="2" fill="black"/>
+  
+  <!-- Pink Mask on Dentist -->
+  <rect x="160" y="155" width="80" height="50" fill="#ff69b4" rx="8" opacity="0.85"/>
+  <line x1="160" y1="180" x2="240" y2="180" stroke="#ff1493" stroke-width="1"/>
+  <circle cx="165" cy="160" r="4" fill="#ff1493"/>
+  <circle cx="235" cy="160" r="4" fill="#ff1493"/>
+  
+  <!-- Dentist Arms with Instruments -->
+  <!-- Left arm holding mirror -->
+  <rect x="110" y="270" width="40" height="100" fill="url(#skinGradient)" rx="20"/>
+  <!-- Glove -->
+  <ellipse cx="125" cy="380" rx="22" ry="25" fill="white" opacity="0.9"/>
+  <!-- Mirror instrument -->
+  <circle cx="115" cy="400" r="18" fill="#c0c0c0" stroke="#808080" stroke-width="2"/>
+  <rect x="110" y="418" width="10" height="35" fill="#888888"/>
+  
+  <!-- Right arm holding handpiece -->
+  <rect x="290" y="270" width="40" height="100" fill="url(#skinGradient)" rx="20"/>
+  <!-- Glove -->
+  <ellipse cx="310" cy="380" rx="22" ry="25" fill="white" opacity="0.9"/>
+  <!-- Dental handpiece -->
+  <rect x="305" y="390" width="12" height="50" fill="#0099cc" rx="6" stroke="#0066aa" stroke-width="1"/>
+  <circle cx="311" cy="445" r="8" fill="#cccccc"/>
+  
+  <!-- Suction tool -->
+  <rect x="325" y="385" width="8" height="45" fill="#ff6b9d" rx="4"/>
+  
+  <!-- Patient (Bottom) -->
+  <!-- Patient Head - reclined position -->
+  <circle cx="380" cy="480" r="75" fill="url(#skinGradient)"/>
+  
+  <!-- Patient Hair -->
+  <path d="M 305 480 Q 305 410, 380 400 Q 455 410, 455 480" fill="#8b4513"/>
+  
+  <!-- Patient Eyes - open, looking up -->
+  <circle cx="350" cy="450" r="10" fill="white"/>
+  <circle cx="350" cy="450" r="6" fill="#6b5b4e"/>
+  <circle cx="352" cy="448" r="3" fill="black"/>
+  
+  <circle cx="410" cy="450" r="10" fill="white"/>
+  <circle cx="410" cy="450" r="6" fill="#6b5b4e"/>
+  <circle cx="412" cy="448" r="3" fill="black"/>
+  
+  <!-- Patient Mouth - open with smile -->
+  <ellipse cx="380" cy="520" rx="25" ry="20" fill="#fff5e1" stroke="#d4a574" stroke-width="2"/>
+  <!-- Teeth -->
+  <rect x="365" y="510" width="8" height="12" fill="white" stroke="#e0e0e0" stroke-width="0.5"/>
+  <rect x="375" y="510" width="8" height="12" fill="white" stroke="#e0e0e0" stroke-width="0.5"/>
+  <rect x="385" y="510" width="8" height="12" fill="white" stroke="#e0e0e0" stroke-width="0.5"/>
+  <rect x="395" y="510" width="8" height="12" fill="white" stroke="#e0e0e0" stroke-width="0.5"/>
+  
+  <!-- Patient Smile lines -->
+  <path d="M 340 545 Q 350 550, 360 548" stroke="#d4a574" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 400 548 Q 410 550, 420 545" stroke="#d4a574" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Patient Bib -->
+  <path d="M 305 560 L 295 650 Q 380 670, 465 650 L 455 560" fill="#ffb6c1" opacity="0.7"/>
+  
+  <!-- Dental Chair -->
+  <ellipse cx="380" cy="650" rx="180" ry="40" fill="#666666" stroke="#444444" stroke-width="2"/>
+  <rect x="250" y="550" width="30" height="100" fill="#888888"/>
+  <rect x="320" y="620" width="120" height="20" fill="#999999" rx="3"/>
+  
+  <!-- Overhead Light -->
+  <circle cx="250" cy="200" r="30" fill="#ffeb3b" opacity="0.8" stroke="#ffc107" stroke-width="2"/>
+  <!-- Light rays -->
+  <path d="M 250 100 L 250 170" stroke="#ffc107" stroke-width="3" opacity="0.6"/>
+  <path d="M 180 140 L 230 190" stroke="#ffc107" stroke-width="2" opacity="0.6"/>
+  <path d="M 320 140 L 270 190" stroke="#ffc107" stroke-width="2" opacity="0.6"/>
+  
+  <!-- Sparkle effects on teeth -->
+  <circle cx="377" cy="515" r="2" fill="white" opacity="0.8"/>
+  <circle cx="387" cy="515" r="2" fill="white" opacity="0.8"/>
+  
+  <!-- Professional atmosphere indicators -->
+  <!-- Suction hose -->
+  <path d="M 340 390 Q 320 420, 310 480" stroke="#ff6b9d" stroke-width="6" fill="none" opacity="0.6"/>
+  
+  <!-- Instruments tray in background -->
+  <rect x="450" y="250" width="120" height="60" fill="#e0e0e0" stroke="#999" stroke-width="2" rx="4"/>
+  <circle cx="470" cy="270" r="6" fill="#c0c0c0"/>
+  <circle cx="490" cy="270" r="6" fill="#c0c0c0"/>
+  <circle cx="510" cy="270" r="6" fill="#c0c0c0"/>
+  <circle cx="530" cy="270" r="6" fill="#c0c0c0"/>
+  <circle cx="470" cy="290" r="6" fill="#c0c0c0"/>
+  <circle cx="490" cy="290" r="6" fill="#c0c0c0"/>
+  
+  <!-- Title Text -->
+  <text x="300" y="680" font-size="16" font-weight="bold" text-anchor="middle" fill="#0066aa">
+    Procedimento de Implante Dental Profissional
+  </text>
+</svg>

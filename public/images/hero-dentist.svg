@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="skinGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f4a460;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4824d;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8f4f8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b3e5fc;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="500" fill="url(#bgGradient)"/>
+  
+  <!-- Head -->
+  <circle cx="200" cy="120" r="80" fill="url(#skinGradient)"/>
+  
+  <!-- Hair -->
+  <path d="M 120 120 Q 120 40, 200 30 Q 280 40, 280 120" fill="#2c1810"/>
+  
+  <!-- Left Eye -->
+  <circle cx="170" cy="100" r="12" fill="white"/>
+  <circle cx="170" cy="102" r="7" fill="#4a90e2"/>
+  <circle cx="172" cy="100" r="3" fill="black"/>
+  
+  <!-- Right Eye -->
+  <circle cx="230" cy="100" r="12" fill="white"/>
+  <circle cx="230" cy="102" r="7" fill="#4a90e2"/>
+  <circle cx="232" cy="100" r="3" fill="black"/>
+  
+  <!-- Nose -->
+  <path d="M 200 100 L 200 130 L 195 135 M 200 130 L 205 135" stroke="#c9945c" stroke-width="2" fill="none"/>
+  
+  <!-- Mouth with bright smile -->
+  <path d="M 170 150 Q 200 170, 230 150" stroke="#d4484f" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Teeth -->
+  <rect x="175" y="150" width="8" height="10" fill="white" stroke="#999" stroke-width="0.5"/>
+  <rect x="186" y="150" width="8" height="10" fill="white" stroke="#999" stroke-width="0.5"/>
+  <rect x="197" y="150" width="8" height="10" fill="white" stroke="#999" stroke-width="0.5"/>
+  <rect x="208" y="150" width="8" height="10" fill="white" stroke="#999" stroke-width="0.5"/>
+  <rect x="219" y="150" width="8" height="10" fill="white" stroke="#999" stroke-width="0.5"/>
+  
+  <!-- Neck -->
+  <rect x="180" y="200" width="40" height="40" fill="url(#skinGradient)"/>
+  
+  <!-- Shoulders and White Coat -->
+  <ellipse cx="200" cy="260" rx="120" ry="50" fill="white"/>
+  <path d="M 80 260 L 90 340 Q 200 370, 310 340 L 320 260" fill="white" stroke="#ccc" stroke-width="1"/>
+  
+  <!-- Stethoscope -->
+  <circle cx="150" cy="300" r="3" fill="#d4484f"/>
+  <path d="M 150 303 Q 150 330, 160 350" stroke="#d4484f" stroke-width="3" fill="none"/>
+  <path d="M 150 303 Q 150 330, 140 350" stroke="#d4484f" stroke-width="3" fill="none"/>
+  <circle cx="160" cy="355" r="4" fill="#d4484f"/>
+  <circle cx="140" cy="355" r="4" fill="#d4484f"/>
+  
+  <!-- ID Badge -->
+  <rect x="240" y="290" width="60" height="80" fill="#f5f5f5" stroke="#999" stroke-width="2" rx="4"/>
+  <text x="270" y="320" font-size="8" font-weight="bold" text-anchor="middle" fill="#000">Dr. Silva</text>
+  <text x="270" y="335" font-size="6" text-anchor="middle" fill="#666">CRO-SP</text>
+  <text x="270" y="345" font-size="6" text-anchor="middle" fill="#666">12345</text>
+  
+  <!-- Smile accent lines -->
+  <path d="M 160 135 Q 150 130, 145 140" stroke="rgba(0,0,0,0.1)" stroke-width="1" fill="none"/>
+  <path d="M 240 135 Q 250 130, 255 140" stroke="rgba(0,0,0,0.1)" stroke-width="1" fill="none"/>
+</svg>
